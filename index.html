@@ -1,0 +1,90 @@
+<!-- 
+Template for IMA's Creative Coding Lab 
+
+Project A: Generative Creatures
+CCLaboratories Biodiversity Atlas 
+-->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>[ Thermal Fly ]</title>
+
+    <!-- allow special characters, including Arabic, Chinese, Korean, Japanese, etc. -->
+    <meta charset="UTF-8">
+    <!-- link the style sheet -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- import p5.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+    <script>
+        // prevent scrolling when spacebar and arrow keys are pressed.
+        window.addEventListener("keydown", function (e) { if ([32, 37, 38, 39, 40].indexOf(e.keyCode) > -1) { e.preventDefault(); } }, false);
+    </script>
+</head>
+
+<body>
+    <!-- title -->
+    <div id="title-wrapper">
+        <h1 class="headline black">[ Thermal Fly ]</h1>
+    </div>
+
+    <!-- main content -->
+    <div id="main-wrapper">
+        <div id="p5-canvas-container">
+            <!-- This is where your p5 sketch will be appended and appear! -->
+        </div>
+        <div class="two-columns">
+            <div class="left">
+                <h3 class="red">Scientific Name:</h3>
+                <p>Thermus Volucris</p>
+
+                <h3 class="red">Discovered by / at:</h3>
+                <p>Discovered by field ecologists monitoring thermal anomalies in active volcanic zones.</p>
+
+                <h3 class="green">Family:</h3>
+                <p>Thermus Volucris species</p>
+            </div>
+            <div class="right">
+                <h3 class="green">Habitat:</h3>
+                <p>Exists anywhere thermal energy is present.</p>
+
+                <h3 class="green">Appearance:</h3>
+                <p>A vaporous, heat-reactive entity with symmetrical orbiting limbs and twin spectral orbs. Its hue shifts from red to blue with emotional or thermal flux. It emits concentric shock rings and radiates pressure pulses when startled or curious.
+                </p>
+
+                <h3 class="green">Key Characteristics:</h3>
+                <ul>
+                    <li>Reacts to invisible temperature currents.</li>
+                    <li>Breathing and regulating internal heat.</li>
+                    <li>Constantly moving, never still.</li>
+                    <li>A heat entity rather than a physical organism.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="one-column">
+            <p>
+                <span class="yellow">What we know so far about [ Thermal Fly]?</span>
+                It is a heat-bound lifeform, gliding endlessly on rising thermals. Its body pulses with internal energy, while its limbs shift color to sense temperature. It avoids contact with stable surfaces, hinting that its survival depends on constant motion within fluctuating heat and coldness.
+                <br>
+                <span class="yellow">Guidelines for human interaction with this creature</span> We influence it through heat, not touch. Moving the mouse guides thermal currents, drawing it closer with cold or pushing it away with warmth. It reacts to temperature shifts, changing speed, color, and orbit as it senses our presence through the heat we produce, and each press shifts its state, orbit, and speed as it reacts to our presence.
+
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer" class="black">
+        <p>A CCLab project made by [Joe] in [Fall 2025]</p>
+    </div>
+
+    <!-- Home: Link back to the ATLAS page-->
+    <div id="home">
+        <a href="https://cclab.work/atlas">Back to the ATLAS</a>
+    </div>
+
+    <!-- Include your sketch.js file here -->
+    <script src="sketch.js" type="text/javascript"> </script>
+</body>
+
+</html>
